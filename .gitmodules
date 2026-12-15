@@ -19,10 +19,6 @@
 	branch = android-mainline-riscv64
 	path = common-modules/virtual-device
 	url = ../common-modules/virtual-device
-[submodule "kernel/common-modules/wonder"]
-	branch = android-mainline
-	path = common-modules/wonder
-	url = ../common-modules/wonder
 [submodule "kernel/devices/google/raviole"]
 	branch = android-gs-raviole-mainline
 	path = devices/google/raviole
@@ -36,6 +32,10 @@
 	branch = gbl-mainline
 	path = bootable/libbootloader
 	url = ../../platform/bootable/libbootloader
+[submodule "platform/external/abseil-cpp"]
+	branch = main-kernel
+	path = external/abseil-cpp
+	url = ../../platform/external/abseil-cpp
 [submodule "platform/external/argp-standalone"]
 	branch = main-kernel
 	path = external/argp-standalone
@@ -132,10 +132,6 @@
 	branch = main-kernel
 	path = external/libcap-ng
 	url = ../../platform/external/libcap-ng
-[submodule "platform/external/ltp"]
-	branch = main-kernel
-	path = test/ltp
-	url = ../../platform/external/ltp
 [submodule "platform/external/lz4"]
 	branch = main-kernel
 	path = external/lz4
@@ -144,6 +140,10 @@
 	branch = main-kernel
 	path = external/mtools
 	url = ../../platform/external/mtools
+[submodule "platform/external/nasm"]
+	branch = main-kernel
+	path = external/nasm
+	url = ../../platform/external/nasm
 [submodule "platform/external/obstack"]
 	branch = main-kernel
 	path = external/obstack
@@ -156,6 +156,10 @@
 	branch = main-kernel
 	path = external/pigz
 	url = ../../platform/external/pigz
+[submodule "platform/external/protobuf"]
+	branch = main-kernel
+	path = external/protobuf
+	url = ../../platform/external/protobuf
 [submodule "platform/external/python/absl-py"]
 	branch = main-kernel
 	path = external/python/absl-py
@@ -164,6 +168,10 @@
 	branch = main-kernel
 	path = external/rust/android-crates-io
 	url = ../../platform/external/rust/android-crates-io
+[submodule "platform/external/stg"]
+	branch = main-kernel
+	path = external/stg
+	url = ../../platform/external/stg
 [submodule "platform/external/toybox"]
 	branch = main-kernel
 	path = external/toybox
@@ -176,10 +184,10 @@
 	branch = main-kernel
 	path = common-modules/virtio-media
 	url = ../../platform/external/virtio-media
-[submodule "platform/external/zlib"]
+[submodule "platform/external/zlib-madler"]
 	branch = main-kernel
 	path = external/zlib
-	url = ../../platform/external/zlib
+	url = ../../platform/external/zlib-madler
 [submodule "platform/external/zopfli"]
 	branch = main-kernel
 	path = external/zopfli
@@ -228,11 +236,11 @@
 	shallow = true
 	path = prebuilts/jdk/jdk11
 	url = ../../platform/prebuilts/jdk/jdk11
-[submodule "platform/prebuilts/rust-toolchain/linux-x86"]
+[submodule "platform/prebuilts/rust-toolchain/linux-musl-x86"]
 	branch = main-kernel
 	shallow = true
-	path = prebuilts/rust-toolchain/linux-x86
-	url = ../../platform/prebuilts/rust-toolchain/linux-x86
+	path = prebuilts/rust-toolchain/linux-musl-x86
+	url = ../../platform/prebuilts/rust-toolchain/linux-musl-x86
 [submodule "platform/system/libufdt"]
 	branch = main-kernel
 	path = external/libufdt
